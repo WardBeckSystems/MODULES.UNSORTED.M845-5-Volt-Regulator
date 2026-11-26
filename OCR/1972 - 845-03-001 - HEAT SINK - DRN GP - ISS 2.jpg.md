@@ -40,7 +40,7 @@ Mechanical detail of an aluminum heat sink.
 - **Words (OCR):** 55 in 46 lines: 2 HOLEs · '187 DIA · HOLES "128 DIA · 44 · HOLES · .128 DIA _ · HOLe "75 · DIA · '22 · 1.31 · 20 · 3.62
 - **Title block:** (141, 22)–(377, 66) mm: Iss MOD  CKD · USED ON · MATL · WBS · WARD-BECK · 214 · M845 (-43) 86A _ · (.128 Thk) · Al · ALLoY · DRN GP · HEAT · SINK · FINISH · DATE · Nov 72 · VIBRATE 120 · CKD · ANODIzEECLE · Grit
 
-Every curve, box, word and wire group: [1972 - 845-03-001 - HEAT SINK - DRN GP - ISS 2 (traced).json](../MECHANICAL/1972%20-%20845-03-001%20-%20HEAT%20SINK%20-%20DRN%20GP%20-%20ISS%202%20(traced).json) (the CAD file: `1972 - 845-03-001 - HEAT SINK - DRN GP - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1972 - 845-03-001 - HEAT SINK - DRN GP - ISS 2 (traced).json](../MECHANICAL/1972%20-%20845-03-001%20-%20HEAT%20SINK%20-%20DRN%20GP%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1972 - 845-03-001 - HEAT SINK - DRN GP - ISS 2 (traced).dxf`).
 
 ## Full text
 
